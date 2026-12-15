@@ -24,7 +24,8 @@ Marketing wanted to know: **Did the mailers work, was the premium mailer worth i
 - **Use the premium Mailer 2 only if it costs less than about $10 more per customer** than Mailer 1 (break-even based on extra signups × value per member). Otherwise, the cheaper Mailer 1 is the safer choice.
 
 ## Data & method
-- **Data:** Data Science Infinity grocery database (PostgreSQL): 870 campaign customers, transactions Apr–Sep 2020 (3 months before and after the campaign).
+- **Data source:** grocery database provided by the **Data Science Infinity**, used for educational purposes. The raw database is not included in this repository; `data/` contains only the customer-level summary I built with SQL.
+- **Data scope:** 870 campaign customers, transactions Apr–Sep 2020 (3 months before and after the campaign).
 - **SQL:** signup rates by group, spending and profit before vs after, customer profile and distance bands (CTEs, joins, CASE WHEN).
 - **Python:** chi-square tests (`scipy.stats.chi2_contingency`) for mailers vs Control and Mailer 1 vs Mailer 2.
 - **Excel:** pivot-table summaries and a mailer value / break-even model with adjustable cost assumptions.
